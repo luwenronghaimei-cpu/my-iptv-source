@@ -1,24 +1,4 @@
 广东频道,#genre#
-CCTV 1 综合「Relay」,https://iptv.yang-1989.xyz/cn/nrb5zu.m3u8
-CCTV 2 财经「Relay」,https://iptv.yang-1989.xyz/cn/2n97mf.m3u8
-CCTV 3 综艺「Relay」,https://iptv.yang-1989.xyz/cn/vtvngn.m3u8
-CCTV 4 中文国际「Relay」,https://iptv.yang-1989.xyz/cn/8spuxq.m3u8
-CCTV 5 体育「Relay」,https://iptv.yang-1989.xyz/cn/uaua3z.m3u8
-CCTV 5+ 体育赛事「Relay」,https://iptv.yang-1989.xyz/cn/aekcdr.m3u8
-CCTV 6 电影「Relay」,https://iptv.yang-1989.xyz/cn/dma2p9.m3u8
-CCTV 7 国防军事「Relay」,https://iptv.yang-1989.xyz/cn/nm5z8m.m3u8
-CCTV 8 电视剧「Relay」,https://iptv.yang-1989.xyz/cn/q4ndv4.m3u8
-CCTV 9 纪录「Relay」,https://iptv.yang-1989.xyz/cn/qpcmn3.m3u8
-CCTV 10 科教「Relay」,https://iptv.yang-1989.xyz/cn/gua3ne.m3u8
-CCTV 11 戏曲「Relay」,https://iptv.yang-1989.xyz/cn/scnev5.m3u8
-CCTV 12 社会与法「Relay」,https://iptv.yang-1989.xyz/cn/gy8mez.m3u8
-CCTV 13 新闻「Relay」,https://iptv.yang-1989.xyz/cn/w3tv5m.m3u8
-CCTV 14 少儿「Relay」,https://iptv.yang-1989.xyz/cn/zmq78z.m3u8
-CCTV 15 音乐「Relay」,https://iptv.yang-1989.xyz/cn/62b833.m3u8
-CCTV 16 奥林匹克「Relay」,https://iptv.yang-1989.xyz/cn/rz7b7k.m3u8
-CCTV 17 农村农业「Relay」,https://iptv.yang-1989.xyz/cn/ncaanf.m3u8
-CCTV 4K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/jbahdk.m3u8
-CCTV 8K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/9k2hf8.m3u8
 CCTV1,https://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 CCTV2,https://php.jdshipin.com/TVOD/iptv.php?id=cctv2
 CCTV3,https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
@@ -43,11 +23,6 @@ CCTV16,https://cdn.qd.je/163189/cctv16-2
 CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 广东珠江,https://cdn.qd.je/163189/gdzj
 港澳频道,#genre#
-無綫新聞台「Relay」,https://iptv.yang-1989.xyz/hk/v65t44.m3u8
-Now直播台「Relay」,https://iptv.yang-1989.xyz/hk/hhrkg7.m3u8
-Now新聞台「Relay」,https://iptv.yang-1989.xyz/hk/2jt7my.m3u8
-Now財經台「Relay」,https://iptv.yang-1989.xyz/hk/nqpmb6.m3u8
-Now Sports 精選「Relay」,https://iptv.yang-1989.xyz/hk/umus7t.m3u8
 無綫新聞台,https://php.946985.filegear-sg.me/tvbnews.php?id=c
 無綫新聞台國際版,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
 無綫新聞台,https://cdn.qd.je/163189/wxxw
@@ -61,10 +36,6 @@ NOW 80s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW8
 NOW 90s00s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW9
 NOW ROCK,https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 咪咕频道,#genre#
-睛彩广场舞「Relay」,https://iptv.yang-1989.xyz/migu/7t5prf.m3u8
-睛彩青少「Relay」,https://iptv.yang-1989.xyz/migu/gbsewt.m3u8
-睛彩竞技「Relay」,https://iptv.yang-1989.xyz/migu/m2m9qy.m3u8
-睛彩篮球「Relay」,https://iptv.yang-1989.xyz/migu/abb769.m3u8
 睛彩广场舞「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989
 睛彩青少「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989
 睛彩竞技「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989
