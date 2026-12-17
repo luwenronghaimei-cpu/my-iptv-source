@@ -1,24 +1,24 @@
 广东频道,#genre#
-CCTV 1 综合「Relay」,https://iptv.yang-1989.xyz/cn/576u57.m3u8
-CCTV 2 财经「Relay」,https://iptv.yang-1989.xyz/cn/rwkrgu.m3u8
-CCTV 3 综艺「Relay」,https://iptv.yang-1989.xyz/cn/er5y29.m3u8
-CCTV 4 中文国际「Relay」,https://iptv.yang-1989.xyz/cn/efynru.m3u8
-CCTV 5 体育「Relay」,https://iptv.yang-1989.xyz/cn/ztbenr.m3u8
-CCTV 5+ 体育赛事「Relay」,https://iptv.yang-1989.xyz/cn/k4fn4f.m3u8
-CCTV 6 电影「Relay」,https://iptv.yang-1989.xyz/cn/wrhwye.m3u8
-CCTV 7 国防军事「Relay」,https://iptv.yang-1989.xyz/cn/y6uwah.m3u8
-CCTV 8 电视剧「Relay」,https://iptv.yang-1989.xyz/cn/2uneg2.m3u8
-CCTV 9 纪录「Relay」,https://iptv.yang-1989.xyz/cn/n27c2c.m3u8
-CCTV 10 科教「Relay」,https://iptv.yang-1989.xyz/cn/qbpjs2.m3u8
-CCTV 11 戏曲「Relay」,https://iptv.yang-1989.xyz/cn/qtg27g.m3u8
-CCTV 12 社会与法「Relay」,https://iptv.yang-1989.xyz/cn/s96v43.m3u8
-CCTV 13 新闻「Relay」,https://iptv.yang-1989.xyz/cn/yupfxb.m3u8
-CCTV 14 少儿「Relay」,https://iptv.yang-1989.xyz/cn/96jxzh.m3u8
-CCTV 15 音乐「Relay」,https://iptv.yang-1989.xyz/cn/b2b462.m3u8
-CCTV 16 奥林匹克「Relay」,https://iptv.yang-1989.xyz/cn/tada2t.m3u8
-CCTV 17 农村农业「Relay」,https://iptv.yang-1989.xyz/cn/mw8asj.m3u8
-CCTV 4K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/84aq7z.m3u8
-CCTV 8K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/aqrhpn.m3u8
+CCTV 1 综合「Relay」,https://iptv.yang-1989.xyz/cn/n36fdr.m3u8
+CCTV 2 财经「Relay」,https://iptv.yang-1989.xyz/cn/483wa9.m3u8
+CCTV 3 综艺「Relay」,https://iptv.yang-1989.xyz/cn/4sj2ha.m3u8
+CCTV 4 中文国际「Relay」,https://iptv.yang-1989.xyz/cn/zrzhf4.m3u8
+CCTV 5 体育「Relay」,https://iptv.yang-1989.xyz/cn/ndhb3e.m3u8
+CCTV 5+ 体育赛事「Relay」,https://iptv.yang-1989.xyz/cn/n3wng5.m3u8
+CCTV 6 电影「Relay」,https://iptv.yang-1989.xyz/cn/uwvnk7.m3u8
+CCTV 7 国防军事「Relay」,https://iptv.yang-1989.xyz/cn/6ja99b.m3u8
+CCTV 8 电视剧「Relay」,https://iptv.yang-1989.xyz/cn/tasf7n.m3u8
+CCTV 9 纪录「Relay」,https://iptv.yang-1989.xyz/cn/k5wt79.m3u8
+CCTV 10 科教「Relay」,https://iptv.yang-1989.xyz/cn/ue2gdk.m3u8
+CCTV 11 戏曲「Relay」,https://iptv.yang-1989.xyz/cn/6um94z.m3u8
+CCTV 12 社会与法「Relay」,https://iptv.yang-1989.xyz/cn/q6bsaf.m3u8
+CCTV 13 新闻「Relay」,https://iptv.yang-1989.xyz/cn/g7drwu.m3u8
+CCTV 14 少儿「Relay」,https://iptv.yang-1989.xyz/cn/74t9vp.m3u8
+CCTV 15 音乐「Relay」,https://iptv.yang-1989.xyz/cn/jm2ubk.m3u8
+CCTV 16 奥林匹克「Relay」,https://iptv.yang-1989.xyz/cn/pw6jsa.m3u8
+CCTV 17 农村农业「Relay」,https://iptv.yang-1989.xyz/cn/3bengv.m3u8
+CCTV 4K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/899fnd.m3u8
+CCTV 8K 超高清「Relay」,https://iptv.yang-1989.xyz/cn/e86s6p.m3u8
 CCTV1,https://php.jdshipin.com/TVOD/iptv.php?id=cctv1
 CCTV2,https://php.jdshipin.com/TVOD/iptv.php?id=cctv2
 CCTV3,https://php.jdshipin.com/TVOD/iptv.php?id=cctv3
@@ -43,11 +43,11 @@ CCTV16,https://cdn.qd.je/163189/cctv16-2
 CCTV17,https://php.jdshipin.com/TVOD/iptv.php?id=cctv17
 广东珠江,https://cdn.qd.je/163189/gdzj
 港澳频道,#genre#
-無綫新聞台「Relay」,https://iptv.yang-1989.xyz/hk/rhws3m.m3u8
-Now直播台「Relay」,https://iptv.yang-1989.xyz/hk/k387ht.m3u8
-Now新聞台「Relay」,https://iptv.yang-1989.xyz/hk/nf7c32.m3u8
-Now財經台「Relay」,https://iptv.yang-1989.xyz/hk/xkgsbg.m3u8
-Now Sports 精選「Relay」,https://iptv.yang-1989.xyz/hk/ygw5ky.m3u8
+無綫新聞台「Relay」,https://iptv.yang-1989.xyz/hk/trhbu9.m3u8
+Now直播台「Relay」,https://iptv.yang-1989.xyz/hk/8d4zve.m3u8
+Now新聞台「Relay」,https://iptv.yang-1989.xyz/hk/xxqw98.m3u8
+Now財經台「Relay」,https://iptv.yang-1989.xyz/hk/whze9b.m3u8
+Now Sports 精選「Relay」,https://iptv.yang-1989.xyz/hk/jtxs7m.m3u8
 無綫新聞台,https://php.946985.filegear-sg.me/tvbnews.php?id=c
 無綫新聞台國際版,https://php.946985.filegear-sg.me/tvbnews.php?id=inews
 無綫新聞台,https://cdn.qd.je/163189/wxxw
@@ -61,10 +61,10 @@ NOW 80s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW8
 NOW 90s00s,https://php.946985.filegear-sg.me/mytv265.php?id=NOW9
 NOW ROCK,https://php.946985.filegear-sg.me/mytv265.php?id=NOWR
 咪咕频道,#genre#
-睛彩广场舞「Relay」,https://iptv.yang-1989.xyz/migu/gd48vh.m3u8
-睛彩青少「Relay」,https://iptv.yang-1989.xyz/migu/6tnsje.m3u8
-睛彩竞技「Relay」,https://iptv.yang-1989.xyz/migu/78sd7r.m3u8
-睛彩篮球「Relay」,https://iptv.yang-1989.xyz/migu/8hh63j.m3u8
+睛彩广场舞「Relay」,https://iptv.yang-1989.xyz/migu/aw9u7a.m3u8
+睛彩青少「Relay」,https://iptv.yang-1989.xyz/migu/j27brw.m3u8
+睛彩竞技「Relay」,https://iptv.yang-1989.xyz/migu/hw4suh.m3u8
+睛彩篮球「Relay」,https://iptv.yang-1989.xyz/migu/b7a2va.m3u8
 睛彩广场舞「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011523&livemode=1&stbId=YanG-1989
 睛彩青少「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011525&livemode=1&stbId=YanG-1989
 睛彩竞技「移动」,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989
